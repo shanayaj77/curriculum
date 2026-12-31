@@ -26,4 +26,19 @@ Are you done? Good. Next, it's time to practice allowing your front end JavaScri
 
 1. Follow the tutorial in ["How to Build a fullstack Rails 7 backend with React Frontend"](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-ruby-on-rails-v7-project-with-a-react-frontend-on-ubuntu-20-04). It demonstrates how to integrate React with Rails via esbuild, retrieve data from the API layer through an AJAX request using the Fetch API (remember what you learned in the JavaScript lesson ["Working with APIs"](https://www.theodinproject.com/lessons/javascript-working-with-apis)), and handle the CSRF token in non-GET requests.
 
+   <div class="lesson-note lesson-note--warning" markdown="1">
+
+   #### Check the setup worked before moving on
+
+   After the first step of the tutorial, the `rails new` command, open
+   `package.json` in your project and check it lists `esbuild`,
+   `bootstrap`, `@hotwired/turbo-rails`, and `sass`. If any of them are
+   missing, the setup step failed partway through and the app will likely
+   load a blank page, because no JavaScript bundle is built. Delete the
+   project folder and run the `rails new` command again, watching for
+   errors while it runs. The tutorial also starts the app with `bin/dev`,
+   which needs the Foreman gem installed (`gem install foreman`).
+
+   </div>
+
 </div>
