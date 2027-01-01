@@ -20,6 +20,6 @@ This section contains a general overview of topics that you will learn in this l
 
   1. Check out this blog post on [back-end vs front-end programming](http://blog.teamtreehouse.com/i-dont-speak-your-language-frontend-vs-backend) for a quick refresher on the difference between the two.
   1. [A good and short overview of the back end](https://techterms.com/definition/backend).
-  1. Codecademy provides a good step-by-step breakdown of [what happens in the back end when a browser makes a request to a server](https://www.codecademy.com/articles/back-end-architecture).
+  1. Codecademy provides a good step-by-step breakdown of [what happens in the back end when a browser makes a request to a server](https://codecademy.com/article/what-is-back-end-architecture).
 
 </div>
